@@ -26,14 +26,6 @@ export default function Home() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <a
-              href="/Resume.pdf"
-              download
-              className="px-6 md:px-8 py-3 bg-[var(--foreground)] text-[var(--background)] rounded-full font-medium hover:scale-105 transition-transform text-center text-sm md:text-base"
-            >
-              Download CV
-            </a>
-
             <Link
               href="/contact"
               className="px-6 md:px-8 py-3 glass-panel text-[var(--foreground)] rounded-full font-medium hover:scale-105 transition-transform text-sm md:text-base text-center"
